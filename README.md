@@ -51,7 +51,12 @@ analysis.
 
 # TABULATION 
 
+
+<img width="1080" height="1487" alt="image" src="https://github.com/user-attachments/assets/15081f80-7eb4-46b0-87d0-8f1a88348c9e" />
+
 # CALCULATION 
+
+<img width="1080" height="1487" alt="image" src="https://github.com/user-attachments/assets/43b0c55c-e067-4c0d-b2e6-15b57f19c9c1" />
 
 # MODEL GRAPH 
 
