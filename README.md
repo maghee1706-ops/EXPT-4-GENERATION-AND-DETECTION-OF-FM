@@ -56,8 +56,14 @@ analysis.
 
 # CALCULATION 
 
-<img width="1080" height="1487" alt="image" src="https://github.com/user-attachments/assets/43b0c55c-e067-4c0d-b2e6-15b57f19c9c1" />
+<img width="1408" height="1600" alt="image" src="https://github.com/user-attachments/assets/c177e75f-9eb3-400f-bbee-876e8d729683" />
+
+<img width="899" height="1599" alt="image" src="https://github.com/user-attachments/assets/5044a620-8425-4088-853a-e3d596a9f89a" />
 
 # MODEL GRAPH 
 
+<img width="899" height="1599" alt="image" src="https://github.com/user-attachments/assets/01897e75-da55-4edf-9c31-1e3b529abd40" />
+
 # RESULT
+
+<img width="1600" height="767" alt="image" src="https://github.com/user-attachments/assets/8d6ba84f-60c4-4881-9310-8bf5316d1044" />
